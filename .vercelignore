@@ -1,0 +1,8 @@
+/.claude
+.env*
+/docs
+/scripts
+/supabase
+/AGENTS.md
+*.test.ts
+/tsconfig.tsbuildinfo

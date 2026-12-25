@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["gru1"],
+  "schedules": {
+    "resumen-diario": {
+      "schedule": "0 8 * * *",
+      "timezone": "America/Santiago",
+      "path": "/api/cron/diario",
+      "requestMethod": "GET"
+    }
+  }
+}
